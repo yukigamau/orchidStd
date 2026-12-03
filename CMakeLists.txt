@@ -21,7 +21,7 @@ target_sources (orchidStd
 		FILE_SET CXX_MODULES FILES
 			"orchidStd.ixx"
 			"std/stdCompat.ixx"
-)
+ "std/print.ixx")
 
 target_compile_features (orchidStd PRIVATE cxx_std_23)
 target_compile_features (test_mylib PRIVATE cxx_std_23)
