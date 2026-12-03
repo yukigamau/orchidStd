@@ -1,11 +1,11 @@
 module;
 
-#include <print>
+#include <fmt/core.h>
 
 export module orchidStd.print;
 
 export namespace orchidStd
 {
-	using std::print;
-	using std::println;
+	using fmt::print;
+	using fmt::println;
 }

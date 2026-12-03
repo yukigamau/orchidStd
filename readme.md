@@ -9,3 +9,18 @@ Haven't finished yet. I don't know what need for many other things. I only integ
 # issues
 
 If you think sth needed to be added in, submmit an [isuue](https://github.com/yukigamau/orchidStd/issues)
+
+# requirement
+
+- std cpp 23+
+- vcpkg
+- fmt（in vckpg.json）
+
+# doc
+While you are using other any library, use this library freely, though I'm a loser, the library provided from great programmers would be like a dragon.
+
+## stdCompat.ixx
+There are library from C or C/Cpp-compat.
+
+## print.ixx
+There is no recommand to use `cout` or `cin` if you want to use orchidStd. They are not better than many modern means and I provided fmt in this library.

@@ -26,4 +26,7 @@ target_sources (orchidStd
 target_compile_features (orchidStd PRIVATE cxx_std_23)
 target_compile_features (test_mylib PRIVATE cxx_std_23)
 
+find_package (fmt CONFIG REQUIRED)
+
+target_link_libraries (orchidStd PRIVATE fmt::fmt)
 target_link_libraries (test_mylib PRIVATE orchidStd)
