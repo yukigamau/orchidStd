@@ -1,0 +1,44 @@
+{
+	"modules" : {},
+	"references" : 
+	{
+		"orchidStd" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles\\orchidStd.dir\\orchidStd.ifc"
+		},
+		"orchidStd.compat" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles\\orchidStd.dir\\orchidStd.compat.ifc"
+		},
+		"std" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles\\__cmake_cxx_std_23.dir\\std.ifc"
+		},
+		"std.compat" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles\\__cmake_cxx_std_23.dir\\std.compat.ifc"
+		}
+	},
+	"usages" : 
+	{
+		"orchidStd" : 
+		[
+			"orchidStd.compat",
+			"std",
+			"std.compat"
+		],
+		"orchidStd.compat" : 
+		[
+			"std",
+			"std.compat"
+		],
+		"std.compat" : 
+		[
+			"std"
+		]
+	}
+}

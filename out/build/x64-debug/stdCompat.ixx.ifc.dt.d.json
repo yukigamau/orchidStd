@@ -1,0 +1,10 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\code\\vs\\orchidstd\\std\\stdcompat.ixx",
+        "ProvidedModule": "orchidStd.compat",
+        "Includes": [],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

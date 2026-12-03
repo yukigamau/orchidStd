@@ -1,0 +1,4 @@
+-interface
+-ifcOutput "CMakeFiles\orchidStd.dir\orchidStd.compat.ifc"
+-reference "std=CMakeFiles\__cmake_cxx_std_23.dir\std.ifc"
+-reference "std.compat=CMakeFiles\__cmake_cxx_std_23.dir\std.compat.ifc"

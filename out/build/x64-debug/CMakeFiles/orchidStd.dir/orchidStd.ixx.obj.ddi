@@ -1,0 +1,26 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CMakeFiles\\orchidStd.dir\\orchidStd.ixx.obj",
+            "outputs": [
+                "C:\\code\\vs\\orchidStd\\out\\build\\x64-debug\\vc140.pdb",
+                "CMakeFiles\\orchidStd.dir\\orchidStd.ixx.obj.ddi",
+                "orchidStd.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "orchidStd",
+                    "source-path": "c:\\code\\vs\\orchidstd\\orchidstd.ixx",
+                    "is-interface": true
+                }
+            ],
+            "requires": [
+                {
+                    "logical-name": "orchidStd.compat"
+                }
+            ]
+        }
+    ]
+}

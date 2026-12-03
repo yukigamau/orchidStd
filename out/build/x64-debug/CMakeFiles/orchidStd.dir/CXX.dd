@@ -1,0 +1,7 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles\orchidStd.dir\orchidStd.ixx.obj | CMakeFiles\orchidStd.dir\orchidStd.ifc: dyndep | CMakeFiles\orchidStd.dir\orchidStd.compat.ifc
+  restat = 1
+
+build CMakeFiles\orchidStd.dir\std\stdCompat.ixx.obj | CMakeFiles\orchidStd.dir\orchidStd.compat.ifc: dyndep | CMakeFiles\__cmake_cxx_std_23.dir\std.ifc CMakeFiles\__cmake_cxx_std_23.dir\std.compat.ifc
+  restat = 1
+

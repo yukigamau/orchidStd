@@ -1,0 +1,35 @@
+{
+	"modules" : 
+	{
+		"std" : 
+		{
+			"bmi" : "C:/code/vs/orchidStd/out/build/x64-debug/CMakeFiles/__cmake_cxx_std_23.dir/std.ifc",
+			"is-private" : false
+		},
+		"std.compat" : 
+		{
+			"bmi" : "C:/code/vs/orchidStd/out/build/x64-debug/CMakeFiles/__cmake_cxx_std_23.dir/std.compat.ifc",
+			"is-private" : false
+		}
+	},
+	"references" : 
+	{
+		"std" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles\\__cmake_cxx_std_23.dir\\std.ifc"
+		},
+		"std.compat" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles\\__cmake_cxx_std_23.dir\\std.compat.ifc"
+		}
+	},
+	"usages" : 
+	{
+		"std.compat" : 
+		[
+			"std"
+		]
+	}
+}
