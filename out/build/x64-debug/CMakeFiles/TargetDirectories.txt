@@ -1,5 +1,0 @@
-C:/code/vs/orchidStd/out/build/x64-debug/CMakeFiles/test_mylib.dir
-C:/code/vs/orchidStd/out/build/x64-debug/CMakeFiles/orchidStd.dir
-C:/code/vs/orchidStd/out/build/x64-debug/CMakeFiles/edit_cache.dir
-C:/code/vs/orchidStd/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
-C:/code/vs/orchidStd/out/build/x64-debug/CMakeFiles/__cmake_cxx_std_23.dir
